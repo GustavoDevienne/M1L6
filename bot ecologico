@@ -1,0 +1,53 @@
+import random
+import discord
+import os
+from discord.ext import commands
+
+
+# A variável intents armazena as permissões do bot
+intents = discord.Intents.default()
+# Ativar a permissão para ler o conteúdo das mensagens
+intents.message_content = True
+# Criar um bot e passar as permissões
+bot = commands.Bot(command_prefix='/', intents=intents)
+
+#comando hello
+@bot.command()
+async def hello(ctx):
+    await ctx.send("Olá sou o eco blud")
+
+#comando bye
+@bot.command()
+async def bye(ctx):
+    await ctx.send("Foi bom te conhecer")
+
+#o que o bot faz
+@bot.command()
+async def fazer(ctx):
+    await ctx.send("Eu consigo dizer quanto tempo dura o plastico no mio ambiente")
+
+@bot.command()
+async def eco(ctx):
+    await ctx.send("Sacolas plasticas duram de 10 a 20 anos no meio ambiente")
+
+@bot.command()
+async def eco2(ctx):
+    await ctx.send("Copos descartáveis: 50 anos (algumas fontes chegam a apontar 450 anos devido às ligações químicas)")
+
+@bot.command()
+async def eco3(ctx):
+    await ctx.send("Canudos plásticos: 200 anos")
+
+@bot.command()
+async def eco4(ctx):
+    await ctx.send("Fraldas descartáveis: 450 anos")
+
+@bot.command()
+async def eco5(ctx):
+    await ctx.send("Garrafas PET: de 400 a 600 anos")
+
+@bot.command()
+async def eco6(ctx):
+    await ctx.send("Redes de pesca: até 600 anos")
+
+bot.run("token")
